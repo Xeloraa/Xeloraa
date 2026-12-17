@@ -2,8 +2,6 @@
 
 # xeloraa
 
-I like maths, robotics and making things from scratch.
-
 #### Projects
 
 [**Exact-Relation Coding**](https://github.com/Xeloraa/Exact-Relation-Coding)  
@@ -17,4 +15,4 @@ A little interactive introduction to AI, built with Flutter.
 
 ---
 
-<sub><a href="https://github.com/Xeloraa?tab=repositories">repositories ↗</a> · <a href="scripts/draw_curve.py">the little curve ↗</a></sub>
+<sub><a href="https://github.com/Xeloraa?tab=repositories">repositories ↗</a> · <a href="scripts/draw_curve.py">curve source ↗</a></sub>
