@@ -1,16 +1,20 @@
-## Hi there 👋
+<img align="right" width="200" src="assets/curve.svg" alt="Lissajous curve, frequency ratio 3 to 2">
 
-<!--
-**Xeloraa/Xeloraa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# xeloraa
 
-Here are some ideas to get you started:
+I like maths, robotics and making things from scratch.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Projects
+
+[**Exact-Relation Coding**](https://github.com/Xeloraa/Exact-Relation-Coding)  
+Research on exact relations and lossless compression.
+
+[**Myanglish**](https://github.com/Xeloraa/myanglish-keyboard)  
+An experimental keyboard for romanised Burmese.
+
+[**DetectiveByte**](https://github.com/Xeloraa/DetectiveByte)  
+A little interactive introduction to AI, built with Flutter.
+
+---
+
+<sub><a href="https://github.com/Xeloraa?tab=repositories">repositories ↗</a> · <a href="scripts/draw_curve.py">the little curve ↗</a></sub>
