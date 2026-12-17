@@ -1,18 +1,18 @@
-<img align="right" width="200" src="assets/curve.svg" alt="Lissajous curve, frequency ratio 3 to 2">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/observatory-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/observatory-light.svg">
+  <img alt="Pixel observatory beside a lake, beneath a synthetic star field and crescent moon." src="assets/observatory-light.svg" width="760">
+</picture>
 
-# xeloraa
-
-#### Projects
+### Projects
 
 [**Exact-Relation Coding**](https://github.com/Xeloraa/Exact-Relation-Coding)  
-Research on exact relations and lossless compression.
+Exact relations and lossless compression.
 
 [**Myanglish**](https://github.com/Xeloraa/myanglish-keyboard)  
-An experimental keyboard for romanised Burmese.
+Experimental keyboard for romanised Burmese.
 
 [**DetectiveByte**](https://github.com/Xeloraa/DetectiveByte)  
-A little interactive introduction to AI, built with Flutter.
+Interactive introduction to AI, built with Flutter.
 
----
-
-<sub><a href="https://github.com/Xeloraa?tab=repositories">repositories ↗</a> · <a href="scripts/draw_curve.py">curve source ↗</a></sub>
+<sub><a href="scripts/draw_observatory.cjs">figure source</a></sub>
